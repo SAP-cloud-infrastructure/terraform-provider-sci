@@ -7,14 +7,14 @@ require (
 	github.com/go-openapi/strfmt v0.27.4
 	github.com/go-openapi/validate v1.0.1
 	github.com/gophercloud/gophercloud/v2 v2.16.0
-	github.com/gophercloud/utils/v2 v2.0.0-20260922174841-b4759ea0529b
+	github.com/gophercloud/utils/v2 v2.0.0-20261130144151-10bef8345b5d
 	github.com/hashicorp/terraform-plugin-sdk/v2 v2.40.1
 	github.com/sapcc/andromeda v1.1.3
 	github.com/sapcc/archer/v2 v2.7.3
 	github.com/sapcc/go-api-declarations v1.25.1
 	github.com/sapcc/gophercloud-sapcc/v2 v2.2.0
 	github.com/sapcc/kubernikus v1.0.1-0.20250603090049-415897d6bcf8
-	github.com/terraform-provider-openstack/utils/v2 v2.0.0-20260520075407-97524fbad4a0
+	github.com/terraform-provider-openstack/utils/v2 v2.0.0-20261201124702-620379ce26eb
 	go.xyrillian.de/gg v1.21.0
 	k8s.io/client-go v0.36.3
 	sigs.k8s.io/yaml v1.6.0
