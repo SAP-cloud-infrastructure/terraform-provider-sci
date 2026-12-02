@@ -180,6 +180,8 @@ github.com/hashicorp/go-plugin v1.8.0 h1:ie8S6RRY8RvB2usYZv+AAZ/wBvx2AU5p5QeP5j/
 github.com/hashicorp/go-plugin v1.8.0/go.mod h1:BExt6KEaIYx804z8k4gRzRLEvxKVb+kn0NMcihqOqb8=
 github.com/hashicorp/go-uuid v1.0.3 h1:2gKiV6YVmrJ1i2CKKa9obLvRieoRGviZFL26PcT/Co8=
 github.com/hashicorp/go-uuid v1.0.3/go.mod h1:6SBZvOh/SIDV7/2o3Jml5SYk/TvGqwFJ/bN7x4byOro=
+github.com/hashicorp/go-uuid v1.0.4 h1:ZrN80XjMzpRYk+2FxMDy2A2zz0d5QjJ7GMFSkZLj12A=
+github.com/hashicorp/go-uuid v1.0.4/go.mod h1:x2Ds7vSkQ2n/yQj8Synnxmt0zt1l26uCAjxIhChisLU=
 github.com/hashicorp/go-version v1.9.0 h1:CeOIz6k+LoN3qX9Z0tyQrPtiB1DFYRPfCIBtaXPSCnA=
 github.com/hashicorp/go-version v1.9.0/go.mod h1:fltr4n8CU8Ke44wwGCBoEymUuxUHl09ZGVZPK5anwXA=
 github.com/hashicorp/hcl/v2 v2.24.0 h1:2QJdZ454DSsYGoaE6QheQZjtKZSUs9Nh2izTWiwQxvE=
@@ -280,6 +282,8 @@ github.com/sapcc/archer/v2 v2.7.2 h1:hA211EAzxU5ft2dkQYdcfU/ecx5j4uVo2+MPs7VssPo
 github.com/sapcc/archer/v2 v2.7.2/go.mod h1:KartoTzmsUFRg77bxjqUq0LRn7bccGrIh0XODbI8Tgs=
 github.com/sapcc/archer/v2 v2.7.3 h1:bZcvxz0xd0S57BtCDHL7eLw4dJYQhRO1HEq+V+DZU/4=
 github.com/sapcc/archer/v2 v2.7.3/go.mod h1:KartoTzmsUFRg77bxjqUq0LRn7bccGrIh0XODbI8Tgs=
+github.com/sapcc/archer/v2 v2.9.2 h1:Hp71KqWTSGVssbAE7yUbvDgjD0z1zrx4o8NzzxP3VVk=
+github.com/sapcc/archer/v2 v2.9.2/go.mod h1:nORn9zV3YVSf+5H6buU0v+DjVn4alilcSB54L9s37xo=
 github.com/sapcc/go-api-declarations v1.25.0 h1:vLkSVV8oaZExoBMEkwX31AqUjZIjwxKkxXr4q2sAAOg=
 github.com/sapcc/go-api-declarations v1.25.0/go.mod h1:7NrwidCCv/MxwBpb/qqYLbQb/eY6rlnYkXwWMGx/wlI=
 github.com/sapcc/go-api-declarations v1.25.1 h1:Lrbf8TZY/ARg0J9IrlrObqnXjrzSzmYKQd/L/a71Lsg=
