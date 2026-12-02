@@ -10,7 +10,7 @@ require (
 	github.com/gophercloud/utils/v2 v2.0.0-20261130144151-10bef8345b5d
 	github.com/hashicorp/terraform-plugin-sdk/v2 v2.40.1
 	github.com/sapcc/andromeda v1.1.3
-	github.com/sapcc/archer/v2 v2.7.3
+	github.com/sapcc/archer/v2 v2.9.2
 	github.com/sapcc/go-api-declarations v1.25.1
 	github.com/sapcc/gophercloud-sapcc/v2 v2.2.0
 	github.com/sapcc/kubernikus v1.0.1-0.20250603090049-415897d6bcf8
@@ -61,7 +61,7 @@ require (
 	github.com/hashicorp/go-cty v1.5.0 // indirect
 	github.com/hashicorp/go-hclog v1.6.3 // indirect
 	github.com/hashicorp/go-plugin v1.8.0 // indirect
-	github.com/hashicorp/go-uuid v1.0.3 // indirect
+	github.com/hashicorp/go-uuid v1.0.4 // indirect
 	github.com/hashicorp/go-version v1.9.0 // indirect
 	github.com/hashicorp/hcl/v2 v2.24.0 // indirect
 	github.com/hashicorp/logutils v1.0.0 // indirect
