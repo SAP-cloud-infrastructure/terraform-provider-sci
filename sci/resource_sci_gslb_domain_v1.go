@@ -86,6 +86,10 @@ func resourceSCIGSLBDomainV1() *schema.Resource {
 				Optional: true,
 				Default:  "A",
 			},
+			"geomap_id": {
+				Type:     schema.TypeString,
+				Optional: true,
+			},
 
 			// computed
 			"cname_target": {
@@ -147,6 +151,10 @@ func resourceSCIGSLBDomainV1Create(ctx context.Context, d *schema.ResourceData, 
 	}
 	if v, ok := d.GetOk("aliases"); ok {
 		domain.Aliases = expandToStringSlice(v.([]any))
+	}
+	if v, ok := d.GetOk("geomap_id"); ok && v != "" {
+		uuid := strfmt.UUID(v.(string))
+		domain.GeomapID = &uuid
 	}
 
 	opts := &domains.PostDomainsParams{
@@ -246,6 +254,11 @@ func resourceSCIGSLBDomainV1Update(ctx context.Context, d *schema.ResourceData, 
 	if d.HasChange("record_type") {
 		v := d.Get("record_type").(string)
 		domain.RecordType = &v
+	}
+	if d.HasChange("geomap_id") {
+		v := d.Get("geomap_id").(string)
+		uuid := strfmt.UUID(v)
+		domain.GeomapID = &uuid
 	}
 
 	opts := &domains.PutDomainsDomainIDParams{
@@ -367,6 +380,9 @@ func andromedaSetDomainResource(d *schema.ResourceData, config *Config, domain *
 	_ = d.Set("project_id", ptrValue(domain.ProjectID))
 	_ = d.Set("service_provider", ptrValue(domain.Provider))
 	_ = d.Set("record_type", ptrValue(domain.RecordType))
+	if domain.GeomapID != nil {
+		_ = d.Set("geomap_id", domain.GeomapID.String())
+	}
 
 	// computed
 	_ = d.Set("cname_target", ptrValue(domain.CnameTarget))
