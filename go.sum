@@ -302,6 +302,8 @@ github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWD
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 github.com/terraform-provider-openstack/utils/v2 v2.0.0-20260520075407-97524fbad4a0 h1:V9GklhzCUFfsqZegdlL7oNszjp8ZlZ0fM/eCnQjthfQ=
 github.com/terraform-provider-openstack/utils/v2 v2.0.0-20260520075407-97524fbad4a0/go.mod h1:TlYnprQfb0y8gKbjNpcGLZmHxWLNno4GQYoVhwUJNg8=
+github.com/terraform-provider-openstack/utils/v2 v2.0.0-20261201124702-620379ce26eb h1:l2ShuT/0ADYJotvOA44cS4t6MY/YYJHPxEugQm84OQ0=
+github.com/terraform-provider-openstack/utils/v2 v2.0.0-20261201124702-620379ce26eb/go.mod h1:wnyszytGpH/qw4S6gkOibZwjtwUhGosj0mSOUOfG0RA=
 github.com/vmihailenco/msgpack v3.3.3+incompatible/go.mod h1:fy3FlTQTDXWkZ7Bh6AcGMlsjHatGryHQYUTf1ShIgkk=
 github.com/vmihailenco/msgpack v4.0.4+incompatible h1:dSLoQfGFAo3F6OoNhwUmLwVgaUXK79GlxNBwueZn0xI=
 github.com/vmihailenco/msgpack v4.0.4+incompatible/go.mod h1:fy3FlTQTDXWkZ7Bh6AcGMlsjHatGryHQYUTf1ShIgkk=
