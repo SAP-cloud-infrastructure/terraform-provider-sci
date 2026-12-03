@@ -25,6 +25,35 @@ resource "sci_gslb_domain_v1" "domain_1" {
 }
 ```
 
+## Example with Geographic Mode
+
+```hcl
+resource "sci_gslb_geomap_v1" "geomap_1" {
+  name                = "example-geomap"
+  default_datacenter  = "dc1"
+  service_provider    = "akamai"
+  scope               = "EXCLUSIVE"
+  
+  assignments = [
+    {
+      country    = "US"
+      datacenter = "dc1"
+    }
+  ]
+}
+
+resource "sci_gslb_domain_v1" "domain_2" {
+  admin_state_up    = true
+  fqdn              = "geo.example.com"
+  mode              = "GEOGRAPHIC"
+  geomap_id         = sci_gslb_geomap_v1.geomap_1.id
+  name              = "geo-example-domain"
+  project_id        = "your-project-id"
+  service_provider  = "akamai"
+  record_type       = "A"
+}
+```
+
 ## Argument Reference
 
 The following arguments are supported:
@@ -42,6 +71,9 @@ The following arguments are supported:
 * `mode` - (Optional) The load balancing mode for the domain. Supported values
   are `ROUND_ROBIN`, `WEIGHTED`, `GEOGRAPHIC`, and `AVAILABILITY`. Defaults to
   `ROUND_ROBIN`.
+
+* `geomap_id` - (Optional) The ID of the geomap to use for geographic load
+  balancing. Required when `mode` is set to `GEOGRAPHIC`.
 
 * `name` - (Optional) The name of the GSLB domain.
 
