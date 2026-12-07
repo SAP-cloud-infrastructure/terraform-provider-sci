@@ -62,8 +62,12 @@ github.com/go-openapi/strfmt v0.27.5 h1:5eY3a5ww8oKbq2LXtM5jMec9Kcr9G+Imrf3zwAij
 github.com/go-openapi/strfmt v0.27.5/go.mod h1:SwN57PtXhi3zS28oAxcdDMdtcrAdBQmijIQJtk46G0I=
 github.com/go-openapi/swag v0.29.2 h1:9n8frkcsuQRA0INU31VbxNxt1zBaHxrHYGEf5BUjFi4=
 github.com/go-openapi/swag v0.29.2/go.mod h1:RkCiX1gCVXWgLOavDXE3ALJrQ/VO2ziiIzOUs3z10xo=
+github.com/go-openapi/swag v0.29.3 h1:SzBuixgab/AJksPECXpV8w0oIkXZr6Z2IC9hx3dMmmI=
+github.com/go-openapi/swag v0.29.3/go.mod h1:tAnDRnwrvLV7t+idPU9VK7iJWyQfTEahGO8IQ3vVrik=
 github.com/go-openapi/swag/cmdutils v0.29.2 h1:cXEzX/nWCODon251f+1HgL75/R4XXML5IZxgLCWMoro=
 github.com/go-openapi/swag/cmdutils v0.29.2/go.mod h1:XziaSVzYqkDvpWXzASfWajw2YvJrLscq610O2XiyqJw=
+github.com/go-openapi/swag/cmdutils v0.29.3 h1:8uVCR5cuRuZ9J+ewkYL7cp4fJETkepb8AOBVHwnoy7M=
+github.com/go-openapi/swag/cmdutils v0.29.3/go.mod h1:XziaSVzYqkDvpWXzASfWajw2YvJrLscq610O2XiyqJw=
 github.com/go-openapi/swag/conv v0.29.2 h1:8c9shoB8l0QRSR6ymq1llHdBWDqpIgJfjTGHx3Vuhm0=
 github.com/go-openapi/swag/conv v0.29.2/go.mod h1:AZS0YigTNf8qNtD6WqJz/N4RUNmpr76SyjFGkq4+p6Q=
 github.com/go-openapi/swag/conv v0.29.3 h1:/vaxRbi6PfPJ7g6HqvmdJ0IPyKkANeo+HtkJh/QDdrQ=
@@ -84,8 +88,12 @@ github.com/go-openapi/swag/loading v0.29.3 h1:vQR/DlDXYSTacBh7sDLX8GGKLa34K9XP0Z
 github.com/go-openapi/swag/loading v0.29.3/go.mod h1:UTHC1ElgJgd6hyDWLKsQQQ+ctOpbGou9Li0bU6YXWOA=
 github.com/go-openapi/swag/mangling v0.29.2 h1:ltdo3K0tTP4P6zWhVVWDU9D37/YYBuMJRdZxiS2Dtog=
 github.com/go-openapi/swag/mangling v0.29.2/go.mod h1:RjDi4TnItAenS3cgCXSpIl1kKbjG7il6pnmQVl/8bp8=
+github.com/go-openapi/swag/mangling v0.29.3 h1:bZYiYi7nn+G1Ou7YFKJi63HL2upZWYaE+2cuUThp6N0=
+github.com/go-openapi/swag/mangling v0.29.3/go.mod h1:4QdO0G7O0URCr2YNDE8n243Xn2sQuTUO3BtJDIQHy0k=
 github.com/go-openapi/swag/netutils v0.29.2 h1:dBli6jyUa93sDS/XYWShJzf4+nnVfFKfvY9SLUaUzB8=
 github.com/go-openapi/swag/netutils v0.29.2/go.mod h1:1pM6Xg/Um8E1eps3umWl8Hme3ByWXOtHsvFC0CULHUE=
+github.com/go-openapi/swag/netutils v0.29.3 h1:w5qCxSl4HEoVoMa2pxzr10Y0K5FZ+T5Gyg9bCNXyWE8=
+github.com/go-openapi/swag/netutils v0.29.3/go.mod h1:EADoBrxE4M4SGwfe0KIOtBhr7cEbc3Ilm6tOmtND8So=
 github.com/go-openapi/swag/pools v0.29.2 h1:PlGoDRF8WtSyXkedZZkpW3f9wDhFf3u8KtaBcmgmh8c=
 github.com/go-openapi/swag/pools v0.29.2/go.mod h1:V3lhxVT4qDYRqc2MRSSbLsTYIYV/2HlHafhyEkmzLIc=
 github.com/go-openapi/swag/pools v0.29.3 h1:EPno+8co2WEVgXxplC1DDLVHKZ5KJIWBVTz2wf7psgc=
@@ -234,6 +242,8 @@ github.com/rogpeppe/go-internal v1.14.1/go.mod h1:MaRKkUm5W0goXpeCfT7UZI6fk/L7L7
 github.com/russross/blackfriday/v2 v2.1.0/go.mod h1:+Rmxgy9KzJVeS9/2gXHxylqXiyQDYRxCVz55jmeOWTM=
 github.com/sapcc/andromeda v1.1.4-0.20261128064926-f1cf05bce836 h1:6UY1Rd7rTn5apwMEZBYNFl8qr+swcsC+3gCUpyhD4PI=
 github.com/sapcc/andromeda v1.1.4-0.20261128064926-f1cf05bce836/go.mod h1:F3CnaWhaeaEP25GXyRVROvA49Ba0EmkziTNho9V+JBA=
+github.com/sapcc/andromeda v1.1.4-0.20261205034233-19c36d349301 h1:GkbkCVZAUb9s1hrCJmJL+djBOg34WOxjkyaoqYcb3sk=
+github.com/sapcc/andromeda v1.1.4-0.20261205034233-19c36d349301/go.mod h1:p+UevRFehhHRfUlfdOKoUa5oNtcenIDBLxT75eN/4qY=
 github.com/sapcc/archer/v2 v2.9.2 h1:Hp71KqWTSGVssbAE7yUbvDgjD0z1zrx4o8NzzxP3VVk=
 github.com/sapcc/archer/v2 v2.9.2/go.mod h1:nORn9zV3YVSf+5H6buU0v+DjVn4alilcSB54L9s37xo=
 github.com/sapcc/go-api-declarations v1.25.1 h1:Lrbf8TZY/ARg0J9IrlrObqnXjrzSzmYKQd/L/a71Lsg=
