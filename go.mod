@@ -10,7 +10,7 @@ require (
 	github.com/gophercloud/utils/v2 v2.0.0-20261130144151-10bef8345b5d
 	github.com/hashicorp/terraform-plugin-sdk/v2 v2.41.1
 	github.com/sapcc/andromeda v1.1.4-0.20261205034233-19c36d349301
-	github.com/sapcc/archer/v2 v2.9.2
+	github.com/sapcc/archer/v2 v2.9.3
 	github.com/sapcc/go-api-declarations v1.25.1
 	github.com/sapcc/gophercloud-sapcc/v2 v2.2.0
 	github.com/sapcc/kubernikus v1.0.1-0.20250603090049-415897d6bcf8
